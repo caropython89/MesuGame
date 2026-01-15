@@ -21,7 +21,23 @@ print("👏 (Tres aplausos)")
 Thread.sleep(forTimeInterval: 1.0)
 
 cantar(lista: estrofa2, segundos: 0.8)
-print("Chinita")
-print("Japón")
-print("Media vuelta y...")
-print("POOON")
+print("👏 (Un aplauso)")
+
+print("\n--- ¡AHORA TÚ! ---")
+print("Chinita...")
+print("Japón...")
+print("Media vuelta")
+print("Y pom")
+
+print("\n--- ¡RONDA DE SEGURIDAD! ---")
+print("El tocadiscos espera que digas algo (Chinita, Japón, Media vuelta y pom:")
+
+let entradaUsuario: String? = readLine()
+
+// Usamos if let (Desempaquetado seguro)
+if let pasoSeguro = entradaUsuario, !pasoSeguro.isEmpty {
+    // Solo dejamos los paréntesis vacíos
+    print("🎤 El tocadiscos suena fuerte y dice: \(pasoSeguro.uppercased())!!!")
+} else {
+    print("🔇 El tocadiscos hace un ruido extraño... parece que no dijiste nada.")
+}
